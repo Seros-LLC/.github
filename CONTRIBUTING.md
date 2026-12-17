@@ -7,9 +7,10 @@ Thanks for taking the time. This file applies to every repository in the
 
 - **Open an issue first** for anything larger than a typo. Describe the problem, not only
   the fix you have in mind. We would rather agree on the problem than argue about a patch.
-- **Check the scope.** These are Seros, LLC's own repositories: the website, and a paused
-  application kept as delivery evidence. A change that adds a dependency, a service, or a
-  configuration surface needs a reason that survives a year.
+- **Check the scope.** These are Seros, LLC's own repositories: the public website, the
+  paused product specification, and shared community files. SerosOS is retired
+  (16 December 2026). A change that adds a dependency, a service, or a configuration surface
+  needs a reason that survives a year.
 
 ## Working agreement
 
